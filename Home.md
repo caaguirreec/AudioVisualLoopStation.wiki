@@ -23,5 +23,7 @@ Also, it is required to give all permissions to the app. The command is
 In this project, wiring pi project is implemented, so it is required to install the library in order to identify the events in the gpio of the raspberry pi2. 
 
    git clone git://git.drogon.net/wiringPi
+   
    cd wiringPi
+
    ./build
