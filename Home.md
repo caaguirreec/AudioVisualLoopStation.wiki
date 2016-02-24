@@ -16,7 +16,12 @@ Also, it is required to give all permissions to the app. The command is
 
     chmod 777 path_to_the_jar
 
-Last, but not least, it is important to download and install VLC as a media player. 
+ It is important to download and install VLC as a media player. 
 
     sudo apt-get install vlc
 
+In this project, wiring pi project is implemented, so it is required to install the library in order to identify the events in the gpio of the raspberry pi2. 
+
+   git clone git://git.drogon.net/wiringPi
+   cd wiringPi
+   ./build
