@@ -24,5 +24,5 @@ In this project, pi4j project is implemented, so it is required to install the l
     
     curl -s get.pi4j.com | sudo bash
 
-physically, it is important to note that GPIO 02 for wiring pi(pi4j is based on wiring pi) is in fact the 13 pin in the gpio pinoput of the raspberry as is shown next: 
+physically, it is important to note that GPIO 02(used for start and finish recordings) for wiring pi(pi4j is based on wiring pi) is in fact the 13 pin in the gpio pinoput of the raspberry and GPIO 03 is in fact the pin 15 of the conventional squeme as it is shown next: 
 ![Pinout used: GPIO02 and GPIO03](http://pi4j.com/images/j8header-b-plus.png) 
